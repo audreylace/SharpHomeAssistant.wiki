@@ -14,15 +14,6 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 [SharpHomeAssistantConnection()](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection_SharpHomeAssistantConnection() 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection.SharpHomeAssistantConnection()')
 
 Default constructor for the class.  
-### Fields
-
-***
-[_sendChannel](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection__sendChannel 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection._sendChannel')
-
-
-***
-[_sendTask](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection__sendTask 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection._sendTask')
-
 ### Properties
 
 ***
