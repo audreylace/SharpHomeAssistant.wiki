@@ -18,10 +18,10 @@ URI of the server to connect to.
 The task representing the async operation.
 #### Exceptions
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
-Throws an invalid operation excepption if this class is not in the NotConnected state.
+Throws an invalid operation excepption if this class is not in the NotConnected state.  
 [ConnectFailedException](AudreysCloud_Community_SharpHomeAssistant_Exceptions_ConnectFailedException 'AudreysCloud.Community.SharpHomeAssistant.Exceptions.ConnectFailedException')  
-Thrown when the remote server rejects the authentication message or a websocket failure is encountered during the connect attempt.
+Thrown when the remote server rejects the authentication message or a websocket failure is encountered during the connect attempt.  
 [SharpHomeAssistantProtocolException](AudreysCloud_Community_SharpHomeAssistant_Exceptions_SharpHomeAssistantProtocolException 'AudreysCloud.Community.SharpHomeAssistant.Exceptions.SharpHomeAssistantProtocolException')  
-Thrown if some sort of internal error occurs during the authentication handshake.
+Thrown if some sort of internal error occurs during the authentication handshake.  
 [System.OperationCanceledException](https://docs.microsoft.com/en-us/dotnet/api/System.OperationCanceledException 'System.OperationCanceledException')  
-If the source of the cancellation token is cancelled.
+If the source of the cancellation token is cancelled.  

@@ -15,6 +15,6 @@ Used to cancel the graceful operation. This is equivalent to calling Abort.
 Task representing the asyncronous operation.
 #### Exceptions
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
-Throws an invalid operation exception if this class is not in the Connected state.
+Throws an invalid operation exception if this class is not in the Connected state.  
 ### Remarks
-Exceptions that occured in any internal task will bubble up through this method since all background operations are joined here.
+Exceptions that occured in any internal task will bubble up through this method since all background operations are joined here.  
