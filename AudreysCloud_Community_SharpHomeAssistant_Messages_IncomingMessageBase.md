@@ -31,9 +31,6 @@ String identifying the type of this message.
 [GetMessageTypeString(Type)](AudreysCloud_Community_SharpHomeAssistant_Messages_IncomingMessageBase_GetMessageTypeString(System_Type) 'AudreysCloud.Community.SharpHomeAssistant.Messages.IncomingMessageBase.GetMessageTypeString(System.Type)')
 
 Returns the string value of message type.  
-  
-Application code should use TryConvert instead of this method. This method's main purpose  
-is to support json conversions and other internal operations.  
 
 ***
 [TryConvert&lt;TOutType&gt;(IncomingMessageBase, TOutType)](AudreysCloud_Community_SharpHomeAssistant_Messages_IncomingMessageBase_TryConvert_TOutType_(AudreysCloud_Community_SharpHomeAssistant_Messages_IncomingMessageBase_TOutType) 'AudreysCloud.Community.SharpHomeAssistant.Messages.IncomingMessageBase.TryConvert&lt;TOutType&gt;(AudreysCloud.Community.SharpHomeAssistant.Messages.IncomingMessageBase, TOutType)')

@@ -2,9 +2,6 @@
 ### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages 'AudreysCloud.Community.SharpHomeAssistant.Messages').[IncomingMessageBase](AudreysCloud_Community_SharpHomeAssistant_Messages_IncomingMessageBase 'AudreysCloud.Community.SharpHomeAssistant.Messages.IncomingMessageBase')
 ## IncomingMessageBase.GetMessageTypeString(Type) Method
 Returns the string value of message type.  
-  
-Application code should use TryConvert instead of this method. This method's main purpose  
-is to support json conversions and other internal operations.  
 ```csharp
 public static string GetMessageTypeString(System.Type messageType);
 ```

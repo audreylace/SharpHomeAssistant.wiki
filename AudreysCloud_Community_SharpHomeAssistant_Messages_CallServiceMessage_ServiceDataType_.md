@@ -27,4 +27,4 @@ The service name, aka, turn_on in "light.turn_on."
 ***
 [ServiceData](AudreysCloud_Community_SharpHomeAssistant_Messages_CallServiceMessage_ServiceDataType__ServiceData 'AudreysCloud.Community.SharpHomeAssistant.Messages.CallServiceMessage&lt;ServiceDataType&gt;.ServiceData')
 
-Arguemnts to send to the service.  
+Arguments to send to the service.  
