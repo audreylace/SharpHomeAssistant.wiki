@@ -12,7 +12,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ***
 [ConnectFailedException()](AudreysCloud_Community_SharpHomeAssistant_Exceptions_ConnectFailedException_ConnectFailedException() 'AudreysCloud.Community.SharpHomeAssistant.Exceptions.ConnectFailedException.ConnectFailedException()')
 
-Default cosntructor.  
+Default constructor.  
 
 ***
 [ConnectFailedException(string, Exception)](AudreysCloud_Community_SharpHomeAssistant_Exceptions_ConnectFailedException_ConnectFailedException(string_System_Exception) 'AudreysCloud.Community.SharpHomeAssistant.Exceptions.ConnectFailedException.ConnectFailedException(string, System.Exception)')
