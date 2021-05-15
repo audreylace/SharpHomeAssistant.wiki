@@ -13,10 +13,3 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 [Subscription](AudreysCloud_Community_SharpHomeAssistant_Messages_UnsubscribeEventsMessage_Subscription 'AudreysCloud.Community.SharpHomeAssistant.Messages.UnsubscribeEventsMessage.Subscription')
 
 The command id of the initial SubscribeEventsMessage.  
-### Methods
-
-***
-[GetMessageType()](AudreysCloud_Community_SharpHomeAssistant_Messages_UnsubscribeEventsMessage_GetMessageType() 'AudreysCloud.Community.SharpHomeAssistant.Messages.UnsubscribeEventsMessage.GetMessageType()')
-
-Used by OutgoingMessageBase to populate the message type field. Message type field is used  
-by the remote home assistant instance to know what type of message this is.  

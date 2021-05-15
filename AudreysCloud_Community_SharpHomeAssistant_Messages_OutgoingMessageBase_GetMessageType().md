@@ -1,8 +1,7 @@
 #### [SharpHomeAssistant](index 'index')
 ### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages 'AudreysCloud.Community.SharpHomeAssistant.Messages').[OutgoingMessageBase](AudreysCloud_Community_SharpHomeAssistant_Messages_OutgoingMessageBase 'AudreysCloud.Community.SharpHomeAssistant.Messages.OutgoingMessageBase')
 ## OutgoingMessageBase.GetMessageType() Method
-Derived classes override this method to declare the message type. This will be used  
-to populate the type entry of the outging message.  
+Derived classes override this method to declare the message type. This will be used to populate the type entry of the outging message.  
 ```csharp
 protected abstract string GetMessageType();
 ```

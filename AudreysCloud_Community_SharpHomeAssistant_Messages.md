@@ -35,8 +35,7 @@ Base class of all outgoing messages.
 ***
 [PingMessage](AudreysCloud_Community_SharpHomeAssistant_Messages_PingMessage 'AudreysCloud.Community.SharpHomeAssistant.Messages.PingMessage')
 
-Connection ping message. Used to keep the websocket connection open  
-in periods of low activity.  
+Connection ping message. Used to keep the websocket connection open in periods of low activity. Note, you must manualy send it. The connection will not do it for you automatically.  
 
 ***
 [PongMessage](AudreysCloud_Community_SharpHomeAssistant_Messages_PongMessage 'AudreysCloud.Community.SharpHomeAssistant.Messages.PongMessage')

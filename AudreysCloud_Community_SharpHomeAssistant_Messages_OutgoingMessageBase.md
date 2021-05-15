@@ -21,5 +21,4 @@ Type field of the message used by the Home Assistant instance to know what type 
 ***
 [GetMessageType()](AudreysCloud_Community_SharpHomeAssistant_Messages_OutgoingMessageBase_GetMessageType() 'AudreysCloud.Community.SharpHomeAssistant.Messages.OutgoingMessageBase.GetMessageType()')
 
-Derived classes override this method to declare the message type. This will be used  
-to populate the type entry of the outging message.  
+Derived classes override this method to declare the message type. This will be used to populate the type entry of the outging message.  

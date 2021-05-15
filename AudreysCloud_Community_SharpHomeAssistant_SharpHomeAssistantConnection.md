@@ -17,43 +17,13 @@ Default constructor for the class.
 ### Fields
 
 ***
-[_forceShutdown](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection__forceShutdown 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection._forceShutdown')
-
-Cancellation source used to stop all async operations in the class. All async operations  
-should subscribe to token source. This source is cancelled when abort is called.   
-Code is not expected to gracefully recover from this as once this cancellation source  
-is cancelled the class is put into the abort state.  
-
-***
-[_receiveChannel](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection__receiveChannel 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection._receiveChannel')
-
-Channel used to pass messages read from the websocket connection to receivers with backpressure.  
-
-***
-[_receiveTask](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection__receiveTask 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection._receiveTask')
-
-Running receive task. Places messages on the write channel sent from the remote HA instance over the websocket.  
-
-***
 [_sendChannel](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection__sendChannel 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection._sendChannel')
 
-Channel used to pass messages to write from consumers to the websocket connection with backpressure.  
 
 ***
 [_sendTask](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection__sendTask 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection._sendTask')
 
-Running send task. Consumes messages off of the write channel and sends them to the remote HA instance over the websocket.  
-
-***
-[_socket](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection__socket 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection._socket')
-
-The websocket that is used to connect to the Home Assistant instance.
 ### Properties
-
-***
-[_jsonSerializerOptions](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection__jsonSerializerOptions 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection._jsonSerializerOptions')
-
-Json options used to control Json serialization/unserialization.  
 
 ***
 [AccessToken](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection_AccessToken 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection.AccessToken')
@@ -89,8 +59,7 @@ This method opens a websocket connection to the Home Assistant server at the pro
 ***
 [ConnectUsingSocketAsync(WebSocket, CancellationToken)](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection_ConnectUsingSocketAsync(System_Net_WebSockets_WebSocket_System_Threading_CancellationToken) 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection.ConnectUsingSocketAsync(System.Net.WebSockets.WebSocket, System.Threading.CancellationToken)')
 
-This method should be used if you already have an open active websocket connection to a Home  
-Assistant instance but have not yet completed the authentication phase.  
+This method should be used if you already have an open active websocket connection to a Home Assistant instance but have not yet completed the authentication phase.  
   
 https://developers.home-assistant.io/docs/api/websocket/#authentication-phase  
   

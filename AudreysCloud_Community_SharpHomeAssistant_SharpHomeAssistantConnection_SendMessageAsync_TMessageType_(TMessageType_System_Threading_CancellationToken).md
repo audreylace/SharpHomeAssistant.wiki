@@ -27,9 +27,7 @@ The task representing the async send operation. True if the message was queued t
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
 Throws an invalid operation exception if this class is not in the Connected state.
 [System.OperationCanceledException](https://docs.microsoft.com/en-us/dotnet/api/System.OperationCanceledException 'System.OperationCanceledException')  
-If this send operation was cancelled by the   
-passed in cancellation token then the exception's token will equal that.  
-If the token does not match the passed in one, that means that any of the internal cancellation souces have been cancelled. This   
-can happen for many reasons from consuming API calling CloseAsync to the remote connection sending a request close message.  
+If this send operation was cancelled by the  passed in cancellation token then the exception's token will equal that. If the token does not match the passed in one, that means that any of the internal cancellation souces have been cancelled. This can happen for many reasons from consuming API calling CloseAsync to the remote connection sending a request close message.  
+            
 [SharpHomeAssistantProtocolException](AudreysCloud_Community_SharpHomeAssistant_Exceptions_SharpHomeAssistantProtocolException 'AudreysCloud.Community.SharpHomeAssistant.Exceptions.SharpHomeAssistantProtocolException')  
 Thrown if for some reason the message can not be serialized into JSON

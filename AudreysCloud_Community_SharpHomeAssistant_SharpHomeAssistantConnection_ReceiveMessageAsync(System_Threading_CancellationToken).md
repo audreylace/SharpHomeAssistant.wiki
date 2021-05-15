@@ -15,7 +15,4 @@ Token used to abort waiting for a message.
 A task which will be populated with an incoming message once one is received from the websocket. If for some reason the receive failed, null will be returned.
 #### Exceptions
 [System.OperationCanceledException](https://docs.microsoft.com/en-us/dotnet/api/System.OperationCanceledException 'System.OperationCanceledException')  
-If this receive operation was cancelled by the   
-passed in cancellation token then the exception's token will equal that.  
-If the token does not match the passed in one, that means that any of the internal cancellation souces have been cancelled. This   
-can happen for many reasons from consuming API calling CloseAsync to the remote connection sending a request close message.  
+If this receive operation was cancelled by the passed in cancellation token then the exception's token will equal that. If the token does not match the passed in one, that means that any of the internal cancellation souces have been cancelled. This can happen for many reasons from consuming API calling CloseAsync to the remote connection sending a request close message.  
