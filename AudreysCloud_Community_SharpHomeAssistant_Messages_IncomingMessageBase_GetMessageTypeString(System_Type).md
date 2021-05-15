@@ -13,3 +13,5 @@ The C# type to extract the message string from.
 #### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 String value of the message type as specified in IncomingMessageTypeAttribute.
+### Remarks
+Application code should use TryConvert instead of this method. This method's main purposevis to support json conversions and other internal operations.  
