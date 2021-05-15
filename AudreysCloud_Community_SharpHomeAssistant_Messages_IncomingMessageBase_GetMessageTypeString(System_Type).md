@@ -1,5 +1,5 @@
-#### [SharpHomeAssistant](index.md 'index')
-### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages.md 'AudreysCloud.Community.SharpHomeAssistant.Messages').[IncomingMessageBase](AudreysCloud_Community_SharpHomeAssistant_Messages_IncomingMessageBase.md 'AudreysCloud.Community.SharpHomeAssistant.Messages.IncomingMessageBase')
+#### [SharpHomeAssistant](index 'index')
+### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages 'AudreysCloud.Community.SharpHomeAssistant.Messages').[IncomingMessageBase](AudreysCloud_Community_SharpHomeAssistant_Messages_IncomingMessageBase 'AudreysCloud.Community.SharpHomeAssistant.Messages.IncomingMessageBase')
 ## IncomingMessageBase.GetMessageTypeString(Type) Method
 Returns the string value of message type.  
   

@@ -1,5 +1,5 @@
-#### [SharpHomeAssistant](index.md 'index')
-### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages.md 'AudreysCloud.Community.SharpHomeAssistant.Messages').[ResultMessage](AudreysCloud_Community_SharpHomeAssistant_Messages_ResultMessage.md 'AudreysCloud.Community.SharpHomeAssistant.Messages.ResultMessage')
+#### [SharpHomeAssistant](index 'index')
+### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages 'AudreysCloud.Community.SharpHomeAssistant.Messages').[ResultMessage](AudreysCloud_Community_SharpHomeAssistant_Messages_ResultMessage 'AudreysCloud.Community.SharpHomeAssistant.Messages.ResultMessage')
 ## ResultMessage.CommandId Property
 The ID of the initial command sent out.  
 ```csharp

@@ -1,5 +1,5 @@
-#### [SharpHomeAssistant](index.md 'index')
-### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages.md 'AudreysCloud.Community.SharpHomeAssistant.Messages').[PingMessage](AudreysCloud_Community_SharpHomeAssistant_Messages_PingMessage.md 'AudreysCloud.Community.SharpHomeAssistant.Messages.PingMessage')
+#### [SharpHomeAssistant](index 'index')
+### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages 'AudreysCloud.Community.SharpHomeAssistant.Messages').[PingMessage](AudreysCloud_Community_SharpHomeAssistant_Messages_PingMessage 'AudreysCloud.Community.SharpHomeAssistant.Messages.PingMessage')
 ## PingMessage.GetMessageType() Method
 ```csharp
 protected override string GetMessageType();

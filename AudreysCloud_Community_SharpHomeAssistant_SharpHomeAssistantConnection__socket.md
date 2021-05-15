@@ -1,5 +1,5 @@
-#### [SharpHomeAssistant](index.md 'index')
-### [AudreysCloud.Community.SharpHomeAssistant](AudreysCloud_Community_SharpHomeAssistant.md 'AudreysCloud.Community.SharpHomeAssistant').[SharpHomeAssistantConnection](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection.md 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection')
+#### [SharpHomeAssistant](index 'index')
+### [AudreysCloud.Community.SharpHomeAssistant](AudreysCloud_Community_SharpHomeAssistant 'AudreysCloud.Community.SharpHomeAssistant').[SharpHomeAssistantConnection](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection')
 ## SharpHomeAssistantConnection._socket Field
 The websocket that is used to connect to the Home Assistant instance.
 ```csharp

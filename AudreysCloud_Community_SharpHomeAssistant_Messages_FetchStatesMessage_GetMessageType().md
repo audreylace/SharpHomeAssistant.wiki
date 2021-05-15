@@ -1,5 +1,5 @@
-#### [SharpHomeAssistant](index.md 'index')
-### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages.md 'AudreysCloud.Community.SharpHomeAssistant.Messages').[FetchStatesMessage](AudreysCloud_Community_SharpHomeAssistant_Messages_FetchStatesMessage.md 'AudreysCloud.Community.SharpHomeAssistant.Messages.FetchStatesMessage')
+#### [SharpHomeAssistant](index 'index')
+### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages 'AudreysCloud.Community.SharpHomeAssistant.Messages').[FetchStatesMessage](AudreysCloud_Community_SharpHomeAssistant_Messages_FetchStatesMessage 'AudreysCloud.Community.SharpHomeAssistant.Messages.FetchStatesMessage')
 ## FetchStatesMessage.GetMessageType() Method
 ```csharp
 protected override string GetMessageType();

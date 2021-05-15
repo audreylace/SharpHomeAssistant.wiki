@@ -1,5 +1,5 @@
-#### [SharpHomeAssistant](index.md 'index')
-### [AudreysCloud.Community.SharpHomeAssistant](AudreysCloud_Community_SharpHomeAssistant.md 'AudreysCloud.Community.SharpHomeAssistant').[SharpHomeAssistantConnection](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection.md 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection')
+#### [SharpHomeAssistant](index 'index')
+### [AudreysCloud.Community.SharpHomeAssistant](AudreysCloud_Community_SharpHomeAssistant 'AudreysCloud.Community.SharpHomeAssistant').[SharpHomeAssistantConnection](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection')
 ## SharpHomeAssistantConnection.ConnectUsingSocketAsync(WebSocket, CancellationToken) Method
 This method should be used if you already have an open active websocket connection to a Home  
 Assistant instance but have not yet completed the authentication phase.  
@@ -26,9 +26,9 @@ The task representing the async operation.
 Throws an invalid operation exception if the web socket is not in the open state.
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
 Throws an invalid operation excepption if this class is not in the NotConnected state.
-[ConnectFailedException](AudreysCloud_Community_SharpHomeAssistant_Exceptions_ConnectFailedException.md 'AudreysCloud.Community.SharpHomeAssistant.Exceptions.ConnectFailedException')  
+[ConnectFailedException](AudreysCloud_Community_SharpHomeAssistant_Exceptions_ConnectFailedException 'AudreysCloud.Community.SharpHomeAssistant.Exceptions.ConnectFailedException')  
 Thrown when the remote server rejects the authentication message.
-[SharpHomeAssistantProtocolException](AudreysCloud_Community_SharpHomeAssistant_Exceptions_SharpHomeAssistantProtocolException.md 'AudreysCloud.Community.SharpHomeAssistant.Exceptions.SharpHomeAssistantProtocolException')  
+[SharpHomeAssistantProtocolException](AudreysCloud_Community_SharpHomeAssistant_Exceptions_SharpHomeAssistantProtocolException 'AudreysCloud.Community.SharpHomeAssistant.Exceptions.SharpHomeAssistantProtocolException')  
 Thrown if some sort of internal error occurs during the authentication handshake.
 [System.OperationCanceledException](https://docs.microsoft.com/en-us/dotnet/api/System.OperationCanceledException 'System.OperationCanceledException')  
 If the source of the cancellation token is cancelled.

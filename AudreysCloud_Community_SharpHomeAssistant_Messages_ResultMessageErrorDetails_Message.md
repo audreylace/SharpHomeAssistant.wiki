@@ -1,5 +1,5 @@
-#### [SharpHomeAssistant](index.md 'index')
-### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages.md 'AudreysCloud.Community.SharpHomeAssistant.Messages').[ResultMessageErrorDetails](AudreysCloud_Community_SharpHomeAssistant_Messages_ResultMessageErrorDetails.md 'AudreysCloud.Community.SharpHomeAssistant.Messages.ResultMessageErrorDetails')
+#### [SharpHomeAssistant](index 'index')
+### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages 'AudreysCloud.Community.SharpHomeAssistant.Messages').[ResultMessageErrorDetails](AudreysCloud_Community_SharpHomeAssistant_Messages_ResultMessageErrorDetails 'AudreysCloud.Community.SharpHomeAssistant.Messages.ResultMessageErrorDetails')
 ## ResultMessageErrorDetails.Message Property
 A human readable message describing the error.  
 ```csharp

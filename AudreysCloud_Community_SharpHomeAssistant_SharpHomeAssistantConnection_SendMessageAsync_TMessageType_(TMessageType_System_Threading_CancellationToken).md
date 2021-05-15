@@ -1,5 +1,5 @@
-#### [SharpHomeAssistant](index.md 'index')
-### [AudreysCloud.Community.SharpHomeAssistant](AudreysCloud_Community_SharpHomeAssistant.md 'AudreysCloud.Community.SharpHomeAssistant').[SharpHomeAssistantConnection](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection.md 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection')
+#### [SharpHomeAssistant](index 'index')
+### [AudreysCloud.Community.SharpHomeAssistant](AudreysCloud_Community_SharpHomeAssistant 'AudreysCloud.Community.SharpHomeAssistant').[SharpHomeAssistantConnection](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection')
 ## SharpHomeAssistantConnection.SendMessageAsync&lt;TMessageType&gt;(TMessageType, CancellationToken) Method
 Sends a message to the Home Assistant server.  
 ```csharp
@@ -13,7 +13,7 @@ Type of the message being passed in. This must derive from OutgoingMessageBase.
   
 #### Parameters
 <a name='AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection_SendMessageAsync_TMessageType_(TMessageType_System_Threading_CancellationToken)_message'></a>
-`message` [TMessageType](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection_SendMessageAsync_TMessageType_(TMessageType_System_Threading_CancellationToken).md#AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection_SendMessageAsync_TMessageType_(TMessageType_System_Threading_CancellationToken)_TMessageType 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection.SendMessageAsync&lt;TMessageType&gt;(TMessageType, System.Threading.CancellationToken).TMessageType')  
+`message` [TMessageType](AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection_SendMessageAsync_TMessageType_(TMessageType_System_Threading_CancellationToken)#AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection_SendMessageAsync_TMessageType_(TMessageType_System_Threading_CancellationToken)_TMessageType 'AudreysCloud.Community.SharpHomeAssistant.SharpHomeAssistantConnection.SendMessageAsync&lt;TMessageType&gt;(TMessageType, System.Threading.CancellationToken).TMessageType')  
 Message to send.
   
 <a name='AudreysCloud_Community_SharpHomeAssistant_SharpHomeAssistantConnection_SendMessageAsync_TMessageType_(TMessageType_System_Threading_CancellationToken)_cancellationToken'></a>
@@ -31,5 +31,5 @@ If this send operation was cancelled by the
 passed in cancellation token then the exception's token will equal that.  
 If the token does not match the passed in one, that means that any of the internal cancellation souces have been cancelled. This   
 can happen for many reasons from consuming API calling CloseAsync to the remote connection sending a request close message.  
-[SharpHomeAssistantProtocolException](AudreysCloud_Community_SharpHomeAssistant_Exceptions_SharpHomeAssistantProtocolException.md 'AudreysCloud.Community.SharpHomeAssistant.Exceptions.SharpHomeAssistantProtocolException')  
+[SharpHomeAssistantProtocolException](AudreysCloud_Community_SharpHomeAssistant_Exceptions_SharpHomeAssistantProtocolException 'AudreysCloud.Community.SharpHomeAssistant.Exceptions.SharpHomeAssistantProtocolException')  
 Thrown if for some reason the message can not be serialized into JSON

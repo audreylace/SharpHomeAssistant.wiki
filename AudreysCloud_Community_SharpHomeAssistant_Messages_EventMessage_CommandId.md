@@ -1,5 +1,5 @@
-#### [SharpHomeAssistant](index.md 'index')
-### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages.md 'AudreysCloud.Community.SharpHomeAssistant.Messages').[EventMessage](AudreysCloud_Community_SharpHomeAssistant_Messages_EventMessage.md 'AudreysCloud.Community.SharpHomeAssistant.Messages.EventMessage')
+#### [SharpHomeAssistant](index 'index')
+### [AudreysCloud.Community.SharpHomeAssistant.Messages](AudreysCloud_Community_SharpHomeAssistant_Messages 'AudreysCloud.Community.SharpHomeAssistant.Messages').[EventMessage](AudreysCloud_Community_SharpHomeAssistant_Messages_EventMessage 'AudreysCloud.Community.SharpHomeAssistant.Messages.EventMessage')
 ## EventMessage.CommandId Property
 The ID of this event subscription. This is the ID of the initial SubscribeEventsMessage command.  
 ```csharp
